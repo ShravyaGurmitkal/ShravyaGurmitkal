@@ -2,19 +2,20 @@
 <div align="center"><img width="50%" height="30%" src="https://sbkgroups.com/wp-content/uploads/2020/09/DevSecOps.png"/></div>
 
 
-I’m a Software Developer transitioning into DevSecOps, bringing 3+ years of enterprise integration and full-stack development experience (ex-Infosys) to cloud and application security.
-Based in Denmark and currently focused on building secure, automated, and resilient deployment pipelines.
+I’m a Software Developer transitioning into DevSecOps, bringing 3+ years of enterprise integration and full-stack development experience (ex-Infosys) to multi-cloud and application security.
+Based in Denmark 🇩🇰 and currently focused on building secure, automated, and resilient deployment pipelines across AWS and Microsoft Azure.
 
 ## 🛡️ What I'm Focusing On
 
-- Shifting Security Left
-- Cloud & Infrastructure Security: Securing cloud environments (Azure/AWS) and scanning Infrastructure as Code.
-- Container Security: Hardening Docker images, managing secrets, and securing orchestration workflows.
+- Shifting Security Left: Dependency scanning into automated CI/CD workflows.
+- Multi-Cloud & Infrastructure Security: Securing workloads across AWS & Azure and scanning Infrastructure as Code for misconfigurations.
+- Container & Pipeline Security: Hardening Docker images, managing secrets, and securing Kubernetes orchestration workflow
 
 ## 🛠️ Background & Current Tech Stack
 
-- DevSecOps & Cloud (Learning/Labbing): GitHub Actions, Azure DevOps, Docker, Kubernetes, Terraform, Trivy, SonarQube, OWASP ZAP
-- Prior Dev & Integration Experience: Full-Stack Web Technologies, B2B EDI Integrations, Microsoft Azure, Power Platform
+- Cloud Platforms (Learning/Labbing): AWS, Microsoft Azure
+- DevSecOps, CI/CD & Containers: GitHub Actions, Azure DevOps, Docker, Kubernetes, Terraform, Trivy, SonarQube
+- Prior Dev & Integration Experience: Full-Stack Web Technologies, B2B EDI Integrations, Power Platform (Power Apps, Power Automate, Power BI)
 
 
  ## 📌 Current Details
