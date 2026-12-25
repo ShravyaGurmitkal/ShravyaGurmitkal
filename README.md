@@ -2,15 +2,22 @@
 <div align="center"><img width="50%" height="30%" src="https://thumbs.dreamstime.com/b/modern-flat-editable-line-design-vector-illustration-concept-programming-development-software-coding-process-graphic-77158042.jpg"/></div>
 
 
-Career restarter with 3+ years of experience in software development, including B2B EDI integrations, low-code app design, and full-stack web technologies. I’ve worked across enterprise integration (Infosys) and modern cloud platforms through Microsoft’s Power Up Program.
-Currently expanding my skills in Azure Fundamentals and Power BI, while building business apps using Power Apps, Power Fx, and Power Automate. Passionate about solving business challenges with elegant, user-friendly solutions that make a real impact.
-After relocating to Denmark and taking a career break for childcare and reskilling, I’m now fully available and excited to contribute to innovative teams. I thrive in collaborative environments and love turning complex requirements into clean, scalable solutions.
+I’m a Software Developer transitioning into DevSecOps, bringing 3+ years of enterprise integration and full-stack development experience (ex-Infosys) to cloud and application security.
+Based in Denmark and currently focused on building secure, automated, and resilient deployment pipelines.
+
+## 🛡️ What I'm Focusing On
+
+• Shifting Security Left
+• Cloud & Infrastructure Security: Securing cloud environments (Azure/AWS) and scanning Infrastructure as Code.
+• Container Security: Hardening Docker images, managing secrets, and securing orchestration workflows.
+
+## 🛠️ Background & Current Tech Stack
+
+• DevSecOps & Cloud (Learning/Labbing): GitHub Actions, Azure DevOps, Docker, Kubernetes, Terraform, Trivy, SonarQube, OWASP ZAP
+• Prior Dev & Integration Experience: Full-Stack Web Technologies, B2B EDI Integrations, Microsoft Azure, Power Platform
 
 
  ## 📌 Current Details
- 
-- 🔭 I’m currently Student at Microsoft PowerUp Programer
-- 🌱 I’m currently learning Power Platform, Power Automate, Power BI, Azure, AI
 - 👯 I’m looking to collaborate with a company or organization where I can use my skills which helps in the comapny's growth and advances my carrer
 - 👨‍💻 All my projects are available at **[My Portfolio](https://github.com/ShravyaGurmitkal)**
 - 📧 Reach me@: shravyagrk@gmail.com
