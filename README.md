@@ -1,5 +1,5 @@
 # HI 👋    I'm Shravya
-<div align="center"><img width="50%" height="30%" src="https://media.cybr.com/2026/12/devsecops-fundamentals-course-banner.jpg"/></div>
+<div align="center"><img width="50%" height="30%" src="https://sbkgroups.com/wp-content/uploads/2020/09/DevSecOps.png"/></div>
 
 
 I’m a Software Developer transitioning into DevSecOps, bringing 3+ years of enterprise integration and full-stack development experience (ex-Infosys) to cloud and application security.
