@@ -1,5 +1,5 @@
 # HI 👋    I'm Shravya
-<div align="center"><img width="50%" height="30%" src="https://thumbs.dreamstime.com/b/modern-flat-editable-line-design-vector-illustration-concept-programming-development-software-coding-process-graphic-77158042.jpg"/></div>
+<div align="center"><img width="50%" height="30%" src="https://media.cybr.com/2026/12/devsecops-fundamentals-course-banner.jpg"/></div>
 
 
 I’m a Software Developer transitioning into DevSecOps, bringing 3+ years of enterprise integration and full-stack development experience (ex-Infosys) to cloud and application security.
@@ -13,8 +13,8 @@ Based in Denmark and currently focused on building secure, automated, and resili
 
 ## 🛠️ Background & Current Tech Stack
 
-• DevSecOps & Cloud (Learning/Labbing): GitHub Actions, Azure DevOps, Docker, Kubernetes, Terraform, Trivy, SonarQube, OWASP ZAP
-• Prior Dev & Integration Experience: Full-Stack Web Technologies, B2B EDI Integrations, Microsoft Azure, Power Platform
+- DevSecOps & Cloud (Learning/Labbing): GitHub Actions, Azure DevOps, Docker, Kubernetes, Terraform, Trivy, SonarQube, OWASP ZAP
+- Prior Dev & Integration Experience: Full-Stack Web Technologies, B2B EDI Integrations, Microsoft Azure, Power Platform
 
 
  ## 📌 Current Details
