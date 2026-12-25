@@ -7,9 +7,9 @@ Based in Denmark and currently focused on building secure, automated, and resili
 
 ## 🛡️ What I'm Focusing On
 
-• Shifting Security Left
-• Cloud & Infrastructure Security: Securing cloud environments (Azure/AWS) and scanning Infrastructure as Code.
-• Container Security: Hardening Docker images, managing secrets, and securing orchestration workflows.
+- Shifting Security Left
+- Cloud & Infrastructure Security: Securing cloud environments (Azure/AWS) and scanning Infrastructure as Code.
+- Container Security: Hardening Docker images, managing secrets, and securing orchestration workflows.
 
 ## 🛠️ Background & Current Tech Stack
 
