@@ -3,7 +3,7 @@
 
 
 I’m a Software Developer transitioning into DevSecOps, bringing 3+ years of enterprise integration and full-stack development experience (ex-Infosys) to multi-cloud and application security.
-Based in Denmark 🇩🇰 and currently focused on building secure, automated, and resilient deployment pipelines across AWS and Microsoft Azure.
+Based in Denmark and currently focused on building secure, and automated deployment pipelines across AWS and Microsoft Azure.
 
 ## 🛡️ What I'm Focusing On
 
